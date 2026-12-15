@@ -1,5 +1,13 @@
 # Changelog
 
+## [2.19.0](https://github.com/openeuropa/oe_search/tree/2.19.0) (2026-12-15)
+
+[Full Changelog](https://github.com/openeuropa/oe_search/compare/2.18.0...2.19.0)
+
+**Merged pull requests:**
+
+- EWPP-7730: Bump laminas/laminas-diactoros dependency. [\#175](https://github.com/openeuropa/oe_search/pull/175) ([22Alexandra](https://github.com/22Alexandra))
+
 ## [2.18.0](https://github.com/openeuropa/oe_search/tree/2.18.0) (2026-10-14)
 
 [Full Changelog](https://github.com/openeuropa/oe_search/compare/2.17.1...2.18.0)
